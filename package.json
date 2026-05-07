@@ -1,0 +1,25 @@
+{
+  "name": "ha-task-manager",
+  "version": "1.0.0",
+  "description": "BMAD pipeline task queue manager — Claude Code skill + REST API server for Home Assistant agent systems",
+  "main": "task-server.js",
+  "scripts": {
+    "start": "node task-server.js",
+    "dev": "node --watch task-server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "home-assistant",
+    "bmad",
+    "claude-code",
+    "task-manager",
+    "ha-agent"
+  ],
+  "author": "crs2007",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
